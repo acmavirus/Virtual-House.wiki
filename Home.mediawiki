@@ -17,4 +17,4 @@ Command	Usage	Description
 /sell                   (Menu-based) Quickly liquidate assets for 75% of their purchase price.
 💡 Features & Shortcuts
 Menu Navigation: You can also use buttons like [Work], [Shop], and [Assets] directly within the interactive messages to navigate faster.
-Automatic Systems: Using /upgrade will automatically trigger a /collect for that specific property before applying the new level.
+Automatic Systems: Using /upgrade will automatically trigger a /collect for that specific property before applying the new level.``
